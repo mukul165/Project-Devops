@@ -1,4 +1,5 @@
-https://github.com/mukul165/Project-Devops
+
+https://roadmap.sh/projects/server-stats
 
 # Project DevOps – Server Stats Script
 
